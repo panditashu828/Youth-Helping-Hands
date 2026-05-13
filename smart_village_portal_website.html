@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Youth Helping Hands</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f8fafc;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #1d4ed8, #38bdf8);
+      color: white;
+      padding: 18px 8%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    header h1 {
+      font-size: 26px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 20px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .hero {
+      padding: 85px 8%;
+      background: linear-gradient(rgba(10, 40, 100, 0.78), rgba(10, 40, 100, 0.78)),
+        url('https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=1400&q=80');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+    }
+
+    .hero h2 {
+      font-size: 42px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 18px;
+      max-width: 780px;
+      margin: auto;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 24px;
+      background: #facc15;
+      color: #1f2937;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+      border: none;
+      cursor: pointer;
+      margin-top: 15px;
+    }
+
+    section {
+      padding: 60px 8%;
+    }
+
+    .section-title {
+      text-align: center;
+      font-size: 32px;
+      color: #1d4ed8;
+      margin-bottom: 35px;
+    }
+
+    .about {
+      background: white;
+      border-radius: 18px;
+      padding: 35px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 24px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-6px);
+    }
+
+    .card h3 {
+      color: #2563eb;
+      margin-bottom: 10px;
+    }
+
+    .impact-box {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 20px;
+      text-align: center;
+    }
+
+    .impact {
+      background: white;
+      padding: 25px;
+      border-radius: 14px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    .impact h3 {
+      color: #1d4ed8;
+      font-size: 30px;
+    }
+
+    form {
+      max-width: 720px;
+      margin: auto;
+      background: white;
+      padding: 30px;
+      border-radius: 16px;
+      box-shadow: 0 5px 18px rgba(0, 0, 0, 0.08);
+    }
+
+    label {
+      font-weight: bold;
+      display: block;
+      margin-top: 15px;
+    }
+
+    input, select, textarea {
+      width: 100%;
+      padding: 12px;
+      margin-top: 6px;
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      font-size: 15px;
+    }
+
+    textarea {
+      resize: vertical;
+      min-height: 110px;
+    }
+
+    footer {
+      background: #0f172a;
+      color: white;
+      text-align: center;
+      padding: 22px;
+    }
+
+    @media (max-width: 700px) {
+      header {
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      nav a {
+        margin: 0 8px;
+        font-size: 14px;
+      }
+
+      .hero h2 {
+        font-size: 30px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Youth Helping Hands</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#services">Work</a>
+      <a href="#help">Request Help</a>
+      <a href="#volunteer">Volunteer</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h2>Helping Poor People Through Student Support</h2>
+    <p>
+      Youth Helping Hands is a student-led social service website that connects students, donors,
+      and volunteers to support poor and needy people through food, clothes, education, and basic help.
+    </p>
+    <a href="#help" class="btn">Request Help</a>
+    <a href="#volunteer" class="btn">Join as Volunteer</a>
+  </section>
+
+  <section id="about">
+    <h2 class="section-title">About Our Idea</h2>
+    <div class="about">
+      <p>
+        The main idea of this website is to use student power for social good. Many poor people need
+        small but important support such as food, clothes, books, medicines, and education guidance.
+        Through this platform, students can collect donations, manage volunteer work, and help needy
+        people in a simple and organized way. This project shows how technology and youth can bring
+        positive change in society.
+      </p>
+    </div>
+  </section>
+
+  <section id="services">
+    <h2 class="section-title">How We Help</h2>
+    <div class="cards">
+      <div class="card">
+        <h3>Food Support</h3>
+        <p>Students collect and distribute food packets to poor families and homeless people.</p>
+      </div>
+      <div class="card">
+        <h3>Clothes Donation</h3>
+        <p>People can donate usable clothes, and volunteers deliver them to needy persons.</p>
+      </div>
+      <div class="card">
+        <h3>Education Help</h3>
+        <p>Students provide books, notebooks, basic teaching, and career guidance to poor children.</p>
+      </div>
+      <div class="card">
+        <h3>Medical Support</h3>
+        <p>The website helps connect needy people with basic medical camps and support groups.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Our Impact</h2>
+    <div class="impact-box">
+      <div class="impact">
+        <h3>250+</h3>
+        <p>People Helped</p>
+      </div>
+      <div class="impact">
+        <h3>80+</h3>
+        <p>Student Volunteers</p>
+      </div>
+      <div class="impact">
+        <h3>500+</h3>
+        <p>Food Packets</p>
+      </div>
+      <div class="impact">
+        <h3>120+</h3>
+        <p>Books Donated</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="help">
+    <h2 class="section-title">Request Help</h2>
+    <form onsubmit="submitHelp(event)">
+      <label>Full Name</label>
+      <input type="text" id="name" placeholder="Enter your name" required />
+
+      <label>Mobile Number</label>
+      <input type="tel" id="mobile" placeholder="Enter mobile number" required />
+
+      <label>Location</label>
+      <input type="text" id="location" placeholder="Enter your area/city" required />
+
+      <label>Type of Help Needed</label>
+      <select id="helpType" required>
+        <option value="">Select help type</option>
+        <option>Food Support</option>
+        <option>Clothes Donation</option>
+        <option>Education Help</option>
+        <option>Medical Support</option>
+        <option>Other Help</option>
+      </select>
+
+      <label>Describe Your Problem</label>
+      <textarea id="problem" placeholder="Write your problem here" required></textarea>
+
+      <button class="btn" type="submit">Submit Request</button>
+    </form>
+  </section>
+
+  <section id="volunteer">
+    <h2 class="section-title">Join as Student Volunteer</h2>
+    <form onsubmit="submitVolunteer(event)">
+      <label>Student Name</label>
+      <input type="text" id="studentName" placeholder="Enter your name" required />
+
+      <label>College/School Name</label>
+      <input type="text" id="college" placeholder="Enter your college or school name" required />
+
+      <label>Email Address</label>
+      <input type="email" id="email" placeholder="Enter your email" required />
+
+      <label>Area of Interest</label>
+      <select id="interest" required>
+        <option value="">Select area</option>
+        <option>Food Distribution</option>
+        <option>Teaching Poor Children</option>
+        <option>Donation Collection</option>
+        <option>Medical Camp Support</option>
+        <option>Social Media Awareness</option>
+      </select>
+
+      <button class="btn" type="submit">Become Volunteer</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2026 Youth Helping Hands | College Project Website</p>
+    <p>Created by Ashu Upadhyay</p>
+  </footer>
+
+  <script>
+    function submitHelp(event) {
+      event.preventDefault();
+      const name = document.getElementById('name').value;
+      const helpType = document.getElementById('helpType').value;
+      alert('Thank you ' + name + '! Your request for ' + helpType + ' has been submitted successfully.');
+      event.target.reset();
+    }
+
+    function submitVolunteer(event) {
+      event.preventDefault();
+      const studentName = document.getElementById('studentName').value;
+      alert('Thank you ' + studentName + '! You have successfully joined as a student volunteer.');
+      event.target.reset();
+    }
+  </script>
+</body>
+</html>
